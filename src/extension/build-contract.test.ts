@@ -64,6 +64,21 @@ describe("extension build contract", () => {
   })
 
   /**
+   * Firefox for Android has no bookmarks API, no new-tab or homepage override
+   * and no omnibox, and it cannot reach a local daemon, so the extension has
+   * nothing to show there. AMO offers an extension on Android whenever this
+   * key is present, even as an empty object, so the key has to stay out.
+   */
+  it("the Firefox manifest does not offer the extension on Android", async () => {
+    const firefox = await manifest("firefox")
+
+    expect(firefox.browser_specific_settings).toHaveProperty("gecko")
+    expect(firefox.browser_specific_settings).not.toHaveProperty(
+      "gecko_android"
+    )
+  })
+
+  /**
    * Safari is daemon-only because its WebExtensions implementation has no
    * bookmarks API and no omnibox, and it allows no new-tab override. The
    * manifest is the contract: the capability is omitted, not guarded at

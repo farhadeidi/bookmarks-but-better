@@ -408,8 +408,9 @@ describe("OnboardingWizard source step", () => {
   })
 
   it("skips the source step where a daemon cannot be reached at all", () => {
-    // Firefox for Android: a Browser Source and nothing else, so there is no
-    // vault to add.
+    // A Browser Source and nothing else, so there is no vault to add. No
+    // shipped build is in this state: Firefox for Android has no bookmarks
+    // API either, and the Firefox manifest does not offer it there.
     setPlatformCapabilities({
       buildTarget: "firefox",
       browserSource: true,

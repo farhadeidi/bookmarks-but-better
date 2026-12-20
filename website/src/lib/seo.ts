@@ -58,10 +58,10 @@ export function softwareApplication(screenshot: string): JsonLd {
     description: SITE.tagline,
     applicationCategory: "BrowserApplication",
     // No `operatingSystem`: Chrome and Firefox are browsers, not operating
-    // systems, and the extension runs wherever they do — Firefox for Android
-    // included (`gecko_android` in manifest.firefox.json). Naming three desktop
-    // systems would be both unsupported by this page and short of the truth.
-    // Which browsers it runs in is in `featureList` and on the page.
+    // systems, and the extension runs in their desktop versions. Firefox for
+    // Android is not supported: it gives extensions no bookmarks API and no
+    // new-tab override. This page names no desktop systems, so neither does
+    // this. Which browsers it runs in is in `featureList` and on the page.
     softwareVersion: SITE.version,
     isAccessibleForFree: true,
     // The documented way to say "free". There is no `aggregateRating` or
