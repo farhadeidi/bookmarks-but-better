@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **The Firefox add-on is no longer offered on Firefox for Android.** Android
+  gives extensions no access to bookmarks and no way to replace the new tab
+  page, so it installed there but could not show anything (#113, #115).
+
 ## [4.4.0] - 2026-09-20
 
 ### Added
