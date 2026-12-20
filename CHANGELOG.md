@@ -7,11 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.4.1] - 2026-12-20
+
 ### Fixed
 
 - **The Firefox add-on is no longer offered on Firefox for Android.** Android
   gives extensions no access to bookmarks and no way to replace the new tab
   page, so it installed there but could not show anything (#113, #115).
+
+### Changed
+
+- **`npx bookmarks-but-better` 1.1.4 installs daemon 4.4.1.**
 
 ## [4.4.0] - 2026-09-20
 
@@ -524,6 +530,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Rewrote README for end users with screenshots and badges
 
+[4.4.1]: https://github.com/farhadeidi/bookmarks-but-better/compare/v4.4.0...v4.4.1
 [4.4.0]: https://github.com/farhadeidi/bookmarks-but-better/compare/v4.3.0...v4.4.0
 [4.3.0]: https://github.com/farhadeidi/bookmarks-but-better/compare/v4.2.1...v4.3.0
 [4.2.1]: https://github.com/farhadeidi/bookmarks-but-better/compare/v4.2.0...v4.2.1

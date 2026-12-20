@@ -6,6 +6,10 @@ No advertising, no analytics, no tracking. Everything past that is optional and 
 
 WHAT'S NEW
 
+4.4.1 (20 December 2026)
+
+- No longer offered on Firefox for Android, which gives add-ons no access to bookmarks and no way to replace the new tab page, so it could not show anything there
+
 4.4.0 (20 September 2026)
 
 - Collapsible folder cards. Hover a card's header and a chevron folds the card to its name and bookmark count; Enter on a focused heading does the same. A card stays folded across sessions, and with nested folders on, each card folds on its own
