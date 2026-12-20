@@ -387,11 +387,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          # Pinned, not `ubuntu-latest`: the build machine's glibc sets the oldest
+          # Linux the daemon runs on, so a newer image can drop users silently.
           - target: x86_64-unknown-linux-gnu
-            runner: ubuntu-latest
+            runner: ubuntu-24.04
             archive: tar.gz
           - target: aarch64-unknown-linux-gnu
-            runner: ubuntu-latest
+            runner: ubuntu-24.04
             archive: tar.gz
             # The only target needing anything extra, and it needs exactly one
             # thing: a cross-linker. Kept as matrix data rather than an `if`

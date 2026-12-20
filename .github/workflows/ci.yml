@@ -103,7 +103,9 @@ jobs:
 
   daemon-e2e:
     name: Daemon end-to-end
-    runs-on: ubuntu-latest
+    # Pinned: `ubuntu-latest` is now 26.04, which the Playwright version in
+    # bun.lock refuses to install Chromium on. Unpin together with an upgrade.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - name: Checkout
@@ -171,7 +173,9 @@ jobs:
 
   website:
     name: Marketing website
-    runs-on: ubuntu-latest
+    # Pinned: `ubuntu-latest` is now 26.04, which the Playwright version in
+    # bun.lock refuses to install Chromium on. Unpin together with an upgrade.
+    runs-on: ubuntu-24.04
     # Matches the other Bun jobs. At 15 this job has already been killed
     # mid-`playwright install` on a change it had nothing to do with.
     timeout-minutes: 20
