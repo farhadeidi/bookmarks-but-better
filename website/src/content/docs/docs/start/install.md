@@ -21,6 +21,10 @@ and it never collects your bookmarks.
 2. Add the extension to Firefox.
 3. Open a new tab. The setup wizard starts on its own.
 
+The extension works in Firefox on a computer. Firefox for Android is not
+supported: it does not let add-ons read your bookmarks or replace the new tab
+page, so the extension would have nothing to show there.
+
 ## Safari
 
 The Safari version is coming soon. It is not yet available from the Mac App
