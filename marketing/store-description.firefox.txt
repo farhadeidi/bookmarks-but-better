@@ -1,4 +1,4 @@
-Bookmarks But Better is a bookmark manager that turns your new tab into the bookmarks you already have, with every folder as a card. It can also be set as your Firefox homepage.
+Bookmarks But Better is a bookmark manager that turns your new tab into the bookmarks you already have, with every folder as a card. It can also be set as your Firefox homepage. It works in Firefox on a computer; Firefox for Android does not let add-ons read bookmarks.
 
 Install it and it works. There is no account to create and nothing to configure first. Open a new tab and your folders are there in a responsive masonry layout, with a search palette and a full drag-and-drop organizer, instead of digging through browser menus.
 
